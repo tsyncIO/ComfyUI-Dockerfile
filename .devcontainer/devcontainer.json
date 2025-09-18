@@ -1,0 +1,16 @@
+{
+     "name": "PyTorch Docker Build",
+     "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+     "features": {
+       "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+     },
+     "postCreateCommand": "docker --version",
+     "customizations": {
+       "vscode": {
+         "extensions": [
+           "ms-vscode-remote.remote-containers",
+           "ms-azuretools.vscode-docker"
+         ]
+       }
+     }
+   }
